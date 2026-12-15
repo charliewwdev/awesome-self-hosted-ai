@@ -67,6 +67,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Docling](https://github.com/docling-project/docling) - Converts PDFs and office files into structured text while preserving tables and document layout.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Combines graph and vector retrieval to find related passages and entities for a question.
 - [Onyx](https://github.com/onyx-dot-app/onyx) - Connects workplace data sources to a self-hosted search and chat application.
+- [PickPDF](https://pickpdf.app/pdf-tools/local-ai-pdf) - Answers questions about PDF text using a built-in browser model or a local Ollama or LM Studio server.
 - [Quivr](https://github.com/The-Vibe-Company/quivr) - Indexes incoming content for hybrid search and sends alerts when new items match a query.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Parses documents and retrieves supporting passages for answers with citations.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured) - Splits documents into elements such as headings, tables and paragraphs for indexing.
