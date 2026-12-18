@@ -5,6 +5,8 @@
 
 Run AI software on hardware you control. Check each project’s installation guide for hardware needs, model downloads and any external API dependencies.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-self-hosted-ai/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
